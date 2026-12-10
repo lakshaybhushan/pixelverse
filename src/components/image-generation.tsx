@@ -1,5 +1,5 @@
 "use client";
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { useToast } from "@/components/ui/use-toast";
@@ -41,6 +41,12 @@ const ImageGenerator: React.FC = () => {
 
       const blob = await response.blob();
       setOutput(URL.createObjectURL(blob));
+      setIsModalOpen(true);
+      toast({
+        title: "Success! Image generated",
+        description:
+          "View your generated image by clicking the button `View Generated Image`.",
+      });
     } catch (error) {
       console.error("Error generating image:", error);
     } finally {
@@ -53,17 +59,6 @@ const ImageGenerator: React.FC = () => {
   ) => {
     setInputText(event.target.value);
   };
-
-  useEffect(() => {
-    if (output) {
-      setIsModalOpen(true);
-      toast({
-        title: "Success! Image generated",
-        description:
-          "View your generated image by clicking the button `View Generated Image`.",
-      });
-    }
-  }, [output]);
 
   return (
     <section className="flex w-screen items-center justify-center md:w-full">
