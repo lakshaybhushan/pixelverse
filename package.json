@@ -21,15 +21,15 @@
     "clsx": "^2.0.0",
     "date-fns": "^2.30.0",
     "eslint": "8.50.0",
-    "eslint-config-next": "13.5.3",
+    "eslint-config-next": "15.5.29",
     "lucide-react": "^0.279.0",
-    "next": "13.5.3",
+    "next": "15.5.29",
     "next-themes": "^0.2.1",
-    "postcss": "8.4.30",
+    "postcss": "8.5.23",
     "react": "18.2.0",
     "react-day-picker": "^8.8.2",
     "react-dom": "18.2.0",
-    "sharp": "^0.33.4",
+    "sharp": "0.35.5",
     "tailwind-merge": "^1.14.0",
     "tailwindcss": "3.3.3",
     "tailwindcss-animate": "^1.0.7",
@@ -38,5 +38,14 @@
   "devDependencies": {
     "prettier": "^3.0.3",
     "prettier-plugin-tailwindcss": "^0.5.4"
+  },
+  "overrides": {
+    "postcss": "8.5.23",
+    "sharp": "0.35.5",
+    "rimraf": "5.0.10",
+    "glob": "14.0.6",
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "11.0.12"
+    }
   }
 }
